@@ -48,13 +48,18 @@ int getPlayerMove(char board[9], char playerSymbol) {
     char input[10];
 
     while (true) {
-        std::cout << "Your turn (" << playerSymbol << "). Enter position (1-9) or 'm' for map: ";
+        std::cout << "Your turn (" << playerSymbol << "). Enter position (1-9), 'm' for map or 'q' to quit: ";
         std::cin.getline(input, 10);
 
         if (input[0] == 'm' || input[0] == 'M') {
             displayInstructions();
             continue;
         }
+
+        if (input[0] == 'q' || input[0] == 'Q') {
+            std::cout << "Quitting game...\n";
+            exit(0);
+        }        
 
         try {
             playerMove = std::stoi(input);

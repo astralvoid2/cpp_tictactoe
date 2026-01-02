@@ -11,6 +11,7 @@ void displayInstructions() {
     std::cout << "HOW TO PLAY:\n";
     std::cout << "Enter a number (1-9) to place your symbol in the corresponding cell.\n";
     std::cout << "Enter 'm' at any time to view the position map.\n\n";
+    std::cout << "Enter 'q' at any time to quit the game.\n\n";
     std::cout << "Position Map:\n";
     std::cout << "  1 | 2 | 3\n";
     std::cout << " ---+---+---\n";
