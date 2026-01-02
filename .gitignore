@@ -1,0 +1,17 @@
+# executable file
+tictactoe
+*.exe
+# object files
+*.obj
+*.o
+# compiled dynamic libraries
+*.dll
+*.so
+*.dylib
+# precompiled headers
+*.gch
+*.pch
+# debug files
+*.dSYM/
+*.pdb
+# IDE files
