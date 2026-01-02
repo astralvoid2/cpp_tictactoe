@@ -4,7 +4,7 @@
 #include <ctime>
 
 void computerMove(char board[9], char compSymbol, char playerSymbol, DifficultyLevel difficulty) {
-    int move;
+    int move = 0;
 
     switch (difficulty) {
         case DIFFICULTY_EASY:

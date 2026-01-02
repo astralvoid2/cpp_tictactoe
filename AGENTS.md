@@ -4,12 +4,24 @@ This file provides guidelines for agentic coding assistants working on this Tic 
 
 ## Build Commands
 
-### Full Build
+### Using Makefile (Recommended)
+```bash
+make              # Default build
+make debug        # Debug build with symbols (-g -O0)
+make release      # Release build with optimization (-O2)
+make clean        # Remove build artifacts
+make rebuild      # Clean and rebuild
+make run          # Build and execute
+make help         # Show available targets
+make V=1         # Verbose build
+```
+
+### Manual Compilation (for reference)
 ```bash
 g++ -Wall -Wextra -o tictactoe src/*.cpp
 ```
 
-### Debug Build
+### Debug Manual Build
 ```bash
 g++ -Wall -Wextra -g -o tictactoe src/*.cpp
 ```
@@ -18,7 +30,7 @@ g++ -Wall -Wextra -g -o tictactoe src/*.cpp
 
 Always compile with `-Wall -Wextra` to catch potential issues. The codebase aims to compile with zero warnings.
 
-No automated test suite exists. Manual testing: `./tictactoe` and play through games on all difficulty levels, testing invalid inputs, 'm' command, score tracking, and win/draw detection.
+No automated test suite exists. Manual testing: `./build/tictactoe` and play through games on all difficulty levels, testing invalid inputs, 'm' command, score tracking, and win/draw detection.
 
 ## Code Style Guidelines
 
